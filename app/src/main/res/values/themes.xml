@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Pmccapp2" parent="Theme.MaterialComponents.Light" />
+</resources>

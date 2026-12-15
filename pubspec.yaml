@@ -1,0 +1,50 @@
+name: pmccapp2
+description: "PMCC 4th Watch Official Mobile Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  google_fonts: ^6.2.1
+  supabase_flutter: ^2.8.3
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  just_audio: ^0.9.46
+  audio_service: ^0.18.17
+  video_player: ^2.9.2
+  chewie: ^1.11.0
+  share_plus: ^10.1.4
+  url_launcher: ^6.3.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/home/
+    - assets/images/sermons/
+    - assets/images/devotions/
+    - assets/images/events/
+    - assets/images/testimonies/
+    - assets/images/prayer/
+    - assets/images/media/
+    - assets/images/giving/
+    - assets/images/community/
+    - assets/images/branding/
+    - assets/images/mockups/
+

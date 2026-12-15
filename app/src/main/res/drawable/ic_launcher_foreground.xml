@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- ========================================== -->
+    <!-- 1. HOLY SPIRIT FLAMES (Flame Red, Orange, Gold) -->
+    <!-- ========================================== -->
+
+    <!-- Outer Flame Red Flame -->
+    <path
+        android:pathData="M54,23 C62,29 67,39 64,48 C61,54 47,54 44,48 C41,39 46,29 54,23 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="23"
+                android:endX="54"
+                android:endY="50"
+                android:type="linear">
+                <item android:color="#F21603" android:offset="0.0" />
+                <item android:color="#EB760B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Mid Flame Orange Tongue -->
+    <path
+        android:pathData="M54,26 C60,32 63,40 60,47 C57,51 51,51 48,47 C45,40 48,32 54,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="26"
+                android:endX="54"
+                android:endY="48"
+                android:type="linear">
+                <item android:color="#EB760B" android:offset="0.0" />
+                <item android:color="#F8C40C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Gold Core Flame -->
+    <path
+        android:pathData="M54,30 C58,35 59,41 57,46 C55,49 53,49 51,46 C49,41 50,35 54,30 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="30"
+                android:endX="54"
+                android:endY="47"
+                android:type="linear">
+                <item android:color="#F8C40C" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Wing Flame Tongue -->
+    <path
+        android:pathData="M48,39 C42,34 37,39 39,45 C41,49 45,46 48,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="37"
+                android:startY="34"
+                android:endX="48"
+                android:endY="45"
+                android:type="linear">
+                <item android:color="#F21603" android:offset="0.0" />
+                <item android:color="#F8C40C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Wing Flame Tongue -->
+    <path
+        android:pathData="M60,39 C66,34 71,39 69,45 C67,49 63,46 60,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="71"
+                android:startY="34"
+                android:endX="60"
+                android:endY="45"
+                android:type="linear">
+                <item android:color="#F21603" android:offset="0.0" />
+                <item android:color="#F8C40C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ========================================== -->
+    <!-- 2. BLUE GLOBE WITH GOLD CONTINENTS -->
+    <!-- ========================================== -->
+
+    <!-- Globe Sphere Base -->
+    <path
+        android:pathData="M54,55m-18,0a18,18 0 1,0 36,0a18,18 0 1,0 -36,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="50"
+                android:centerY="50"
+                android:gradientRadius="20"
+                android:type="radial">
+                <item android:color="#078DF5" android:offset="0.0" />
+                <item android:color="#0450CB" android:offset="0.6" />
+                <item android:color="#042A85" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold Globe Rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,55m-18,0a18,18 0 1,0 36,0a18,18 0 1,0 -36,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#F8C40C" />
+
+    <!-- Globe Grid Lines (Lat & Long) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,55 L71,55 M40,47 Q54,43 68,47 M40,63 Q54,67 68,63 M54,37 Q46,55 54,73 M54,37 Q62,55 54,73"
+        android:strokeWidth="0.6"
+        android:strokeColor="#80F8C40C" />
+
+    <!-- Gold Continents -->
+    <path
+        android:fillColor="#F8C40C"
+        android:pathData="M43,45 C47,43 49,47 48,50 C46,52 48,57 46,63 C43,64 40,58 41,52 C40,49 41,46 43,45 Z" />
+    <path
+        android:fillColor="#F8C40C"
+        android:pathData="M53,42 C61,40 67,45 64,50 C66,54 62,59 58,62 C54,58 57,53 54,49 Z" />
+
+    <!-- ========================================== -->
+    <!-- 3. WHITE DOVE WITH OLIVE BRANCH -->
+    <!-- ========================================== -->
+
+    <!-- Soft Dove Shadow -->
+    <path
+        android:fillColor="#40042A85"
+        android:pathData="M44,46 C48,48 60,48 64,46 C60,49 48,49 44,46 Z" />
+
+    <!-- White Dove Wings & Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,39 C48,35 41,36 43,41 C45,42 49,42 51,43 C50,47 52,49 54,48 C56,49 58,47 57,43 C59,42 63,42 65,41 C67,36 60,35 56,39 C55,37 53,37 52,39 Z" />
+
+    <!-- Dove Outline Highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M52,39 C48,35 41,36 43,41 C45,42 49,42 51,43 C50,47 52,49 54,48 C56,49 58,47 57,43 C59,42 63,42 65,41 C67,36 60,35 56,39 C55,37 53,37 52,39 Z"
+        android:strokeWidth="0.5"
+        android:strokeColor="#C5D3EA" />
+
+    <!-- Beak -->
+    <path
+        android:fillColor="#F8C40C"
+        android:pathData="M53,38 L50,39 L53,40 Z" />
+
+    <!-- Olive Branch in Beak -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50,39 Q46,37 43,39"
+        android:strokeWidth="0.8"
+        android:strokeColor="#15803D"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M47,37 A1.5,1 0 0 1 49,38 A1.5,1 0 0 1 47,37 Z" />
+    <path
+        android:fillColor="#F8C40C"
+        android:pathData="M44,38 A1.5,1 0 0 1 46,39 A1.5,1 0 0 1 44,38 Z" />
+
+    <!-- ========================================== -->
+    <!-- 4. OPEN BIBLE WITH GOLD EDGES -->
+    <!-- ========================================== -->
+
+    <!-- 3D Gold Base Cover -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M37,62 Q45,60 54,63 Q63,60 71,62 L71,76 Q63,73 54,76 Q45,73 37,76 Z" />
+
+    <!-- Open Pages (White & Light Grey gradient) -->
+    <path
+        android:pathData="M38,61 Q46,59 54,62 L54,74 Q46,71 38,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="38"
+                android:startY="67"
+                android:endX="54"
+                android:endY="67"
+                android:type="linear">
+                <item android:color="#EAF0F8" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M54,62 Q62,59 70,61 L70,74 Q62,71 54,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="67"
+                android:endX="70"
+                android:endY="67"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#EAF0F8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold Edges Trimming -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,61 Q46,59 54,62 Q62,59 70,61 L70,74 Q62,71 54,74 Q46,71 38,74 Z"
+        android:strokeWidth="1.0"
+        android:strokeColor="#F8C40C" />
+
+    <!-- Center Fold Divider -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,62 L54,74"
+        android:strokeWidth="1.0"
+        android:strokeColor="#042A85" />
+
+    <!-- Scripture Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,64 L51,64 M41,67 L51,67 M41,70 L51,70 M57,64 L67,64 M57,67 L67,67 M57,70 L67,70"
+        android:strokeWidth="0.6"
+        android:strokeColor="#40042A85" />
+
+    <!-- Flame Red / Gold Ribbon Marker -->
+    <path
+        android:fillColor="#F21603"
+        android:pathData="M53,62 L53,79 L54,77 L55,79 L55,62 Z" />
+
+    <!-- ========================================== -->
+    <!-- 5. ISAIAH 45:6 BADGE -->
+    <!-- ========================================== -->
+
+    <!-- Golden Ribbon Body -->
+    <path
+        android:pathData="M32,77 L76,77 L79,81 L76,85 L32,85 L29,81 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="29"
+                android:startY="81"
+                android:endX="79"
+                android:endY="81"
+                android:type="linear">
+                <item android:color="#F8C40C" android:offset="0.0" />
+                <item android:color="#FFEA79" android:offset="0.5" />
+                <item android:color="#F8C40C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Deep Blue Badge Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,77 L76,77 L79,81 L76,85 L32,85 L29,81 Z"
+        android:strokeWidth="1.0"
+        android:strokeColor="#042A85" />
+
+    <!-- Side Ribbon Tails -->
+    <path
+        android:fillColor="#F8C40C"
+        android:pathData="M30,78 L23,76 L25,81 L23,86 L30,84 Z M78,78 L85,76 L83,81 L85,86 L78,84 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,78 L23,76 L25,81 L23,86 L30,84 Z M78,78 L85,76 L83,81 L85,86 L78,84 Z"
+        android:strokeWidth="0.8"
+        android:strokeColor="#042A85" />
+
+    <!-- ========================================== -->
+    <!-- 6. PMCC LETTERING (ROYAL BLUE GRADIENT) -->
+    <!-- ========================================== -->
+
+    <!-- Stylized PMCC Text Banner at Top/Center -->
+    <!-- Letter P -->
+    <path
+        android:pathData="M37,13 L41,13 C43,13 44,14 44,16 C44,18 43,19 41,19 L39,19 L39,22 L37,22 Z M39,15 L39,17 L41,17 C42,17 42.5,16.5 42.5,16 C42.5,15.5 42,15 41,15 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="37"
+                android:startY="13"
+                android:endX="44"
+                android:endY="22"
+                android:type="linear">
+                <item android:color="#078DF5" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Letter M -->
+    <path
+        android:pathData="M46,13 L48.5,13 L50,18 L51.5,13 L54,13 L54,22 L52.2,22 L52.2,16.2 L50.6,21.5 L49.4,21.5 L47.8,16.2 L47.8,22 L46,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="13"
+                android:endX="54"
+                android:endY="22"
+                android:type="linear">
+                <item android:color="#078DF5" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Letter C -->
+    <path
+        android:pathData="M61,15.5 C60.2,14.5 59,14 57.5,14 C55,14 53.5,15.8 53.5,17.5 C53.5,19.2 55,21 57.5,21 C59,21 60.2,20.5 61,19.5 L62.2,20.7 C61,22 59.3,22.8 57.5,22.8 C54,22.8 51.5,20.3 51.5,17.5 C51.5,14.7 54,12.2 57.5,12.2 C59.3,12.2 61,13 62.2,14.3 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="51.5"
+                android:startY="12.2"
+                android:endX="62.2"
+                android:endY="22.8"
+                android:type="linear">
+                <item android:color="#078DF5" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Second Letter C -->
+    <path
+        android:pathData="M71,15.5 C70.2,14.5 69,14 67.5,14 C65,14 63.5,15.8 63.5,17.5 C63.5,19.2 65,21 67.5,21 C69,21 70.2,20.5 71,19.5 L72.2,20.7 C71,22 69.3,22.8 67.5,22.8 C64,22.8 61.5,20.3 61.5,17.5 C61.5,14.7 64,12.2 67.5,12.2 C69.3,12.2 71,13 72.2,14.3 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="61.5"
+                android:startY="12.2"
+                android:endX="72.2"
+                android:endY="22.8"
+                android:type="linear">
+                <item android:color="#078DF5" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>
